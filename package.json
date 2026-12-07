@@ -1,0 +1,24 @@
+{
+  "name": "essentras-seo",
+  "version": "1.0.0",
+  "description": "Small CLI for SEO and AI visibility checks: domain authority, does ChatGPT name a brand, which sites AI answers cite, keyword ideas. Calls the public Essentras MCP server.",
+  "type": "module",
+  "bin": {
+    "essentras-seo": "bin/essentras-seo.mjs"
+  },
+  "files": ["bin", "lib", "README.md", "LICENSE"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  },
+  "keywords": ["seo", "cli", "domain-authority", "domain-rating", "ai-visibility", "geo", "mcp", "keyword-research", "backlinks"],
+  "homepage": "https://github.com/essentras-git/seo-tools-cli#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/essentras-git/seo-tools-cli.git"
+  },
+  "author": "Essentras (https://essentras.com)",
+  "license": "MIT"
+}
