@@ -68,7 +68,7 @@ essentras-seo dr github.com
 ```
 github.com
   Essentras Authority  97 (elite, top 1% of checked domains)
-  Ahrefs DR            97
+  Domain Rating        97 (Domain Rating by Ahrefs)
   Moz DA               n/a
   Referring domains    n/a
   Registered           2007-10-09
@@ -76,9 +76,9 @@ github.com
     aiBlocked (low) robots.txt blocks AI crawlers (Bytespider), so AI assistants may not read or cite the site.
 
   Higher authority publishers with fixed prices:
-    sports.tmcnet.com          DR  80  $217  https://essentras.com/publishers/sports-tmcnet-com
-    ipsnews.net                DR  78  $140  https://essentras.com/publishers/ipsnews-net
-    digest.epizy.com           DR  77  $130  https://essentras.com/publishers/digest-epizy-com
+    sports.tmcnet.com          Ahrefs DR  80  $217  https://essentras.com/publishers/sports-tmcnet-com
+    ipsnews.net                Ahrefs DR  78  $140  https://essentras.com/publishers/ipsnews-net
+    digest.epizy.com           Ahrefs DR  77  $130  https://essentras.com/publishers/digest-epizy-com
 
   Full report: https://essentras.com/tools/domain-authority-checker/github.com
 ```
@@ -184,10 +184,10 @@ essentras-seo outlets "Yahoo"
 ```
 43 placements found
 
-Outlet                 Price  DR  Turnaround         Link      Id
----------------------  -----  --  -----------------  --------  ---------------------
-mcnbiografias.com      $104   55  1-3 business days  dofollow  mcnbiografias-com
-findglocal.com         $110   70  1-2 weeks          dofollow  findglocal-com
+Outlet             Price  Ahrefs DR  Turnaround         Link      Id
+-----------------  -----  ---------  -----------------  --------  -----------------
+mcnbiografias.com  $104   55         1-3 business days  dofollow  mcnbiografias-com
+findglocal.com     $110   70         1-2 weeks          dofollow  findglocal-com
 ...
 ```
 
@@ -257,7 +257,7 @@ Set `ESSENTRAS_MCP_URL` to use another endpoint. Run the live smoke test with `n
 
 ## Where the data comes from
 
-- **Ahrefs Domain Rating** and **Moz Domain Authority** are shown as those vendors report them. **Essentras Authority** is Essentras' own 0 to 100 blend, and the JSON explains what drives it.
+- **Domain Rating by Ahrefs** and **Domain Authority by Moz** are shown as those vendors report them, with the vendor named next to every figure. **Essentras Authority** is Essentras' own 0 to 100 blend, and the JSON explains what drives it.
 - **AI visibility** and **cited sources** come from stored public AI Checks: buyer questions asked to ChatGPT, Gemini, Claude, Perplexity and other models. A single run is a sample, not a ranking. For tracking over time there is the [AI Tracker](https://essentras.com/ai-tracker?utm_source=github&utm_medium=seo-tools-cli).
 - **Keyword ideas** are a dated snapshot of Google Keyword Planner ranges.
 - **Outlets** are the public Essentras marketplace of 5,600+ publications with fixed prices. The full catalog of 153,000+ sites is members-only at [essentras.com/full-catalog](https://essentras.com/full-catalog?utm_source=github&utm_medium=seo-tools-cli).
